@@ -5,7 +5,7 @@
 <!-- ═══════════════════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:3fb950,100:bc8cff&height=130&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" width="100%"/>
 
-<img src="profile-pixel.png" width="300" alt="Pixel portrait of Ravi Panchal"/>
+<img src="ubuntu-terminal.png" width="600" alt="Portrait of Ravi Panchal in an Ubuntu terminal"/>
 
 <h1>Ravi Panchal</h1>
 
