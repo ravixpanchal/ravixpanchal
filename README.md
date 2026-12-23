@@ -5,10 +5,9 @@
 <!-- ═══════════════════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:3fb950,100:bc8cff&height=130&section=header&animation=fadeIn&fontColor=ffffff&fontSize=0" width="100%"/>
 
-<!-- ═══════════════════════════════════════ -->
-<!--           ANIMATED NAME                -->
-<!-- ═══════════════════════════════════════ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=52&duration=2000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=110&lines=RAVI+PANCHAL" alt="Ravi Panchal"/>
+<img src="profile-pixel.png" width="300" alt="Pixel portrait of Ravi Panchal"/>
+
+<h1>Ravi Panchal</h1>
 
 <!-- ═══════════════════════════════════════ -->
 <!--           ANIMATED ROLES               -->
@@ -32,6 +31,15 @@
 ![](https://img.shields.io/badge/B.Tech%202027-0d1117?style=for-the-badge&logo=mortarboard&logoColor=e3b341&labelColor=161b22)
 
 <br/>
+
+<a href="https://github.com/ravixpanchal"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=161b22" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/ravixpanchal/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22" alt="LinkedIn"/></a>
+<a href="https://ravixpanchal.tech"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff&labelColor=161b22" alt="Portfolio"/></a>
+<a href="https://leetcode.com/u/ravixpanchal/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=161b22" alt="LeetCode"/></a>
+<a href="https://auth.geeksforgeeks.org/user/ravipanchal"><img src="https://img.shields.io/badge/GeeksforGeeks-0d1117?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46&labelColor=161b22" alt="GeeksforGeeks"/></a>
+<a href="https://x.com/ravixpanchal"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=ffffff&labelColor=161b22" alt="X"/></a>
+
+<br/><br/>
 
 <table>
 <tr>
@@ -153,17 +161,12 @@ BISAG-N, Gandhinagar
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff&labelColor=161b22)](https://ravixpanchal.tech)
-&nbsp;
-[![Twitter](https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=x&logoColor=1d9bf0&labelColor=161b22)](https://x.com/ravixpanchal)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22)](https://www.linkedin.com/in/ravixpanchal/)
-&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E1306C&labelColor=161b22)](https://www.instagram.com/ravixpanchal/)
-&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=161b22)](https://leetcode.com/u/ravixpanchal/)
-&nbsp;
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0d1117?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46&labelColor=161b22)](https://auth.geeksforgeeks.org/user/ravipanchal)
+<a href="https://github.com/ravixpanchal"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=161b22" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/ravixpanchal/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161b22" alt="LinkedIn"/></a>
+<a href="https://ravixpanchal.tech"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff&labelColor=161b22" alt="Portfolio"/></a>
+<a href="https://leetcode.com/u/ravixpanchal/"><img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=161b22" alt="LeetCode"/></a>
+<a href="https://auth.geeksforgeeks.org/user/ravipanchal"><img src="https://img.shields.io/badge/GeeksforGeeks-0d1117?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46&labelColor=161b22" alt="GeeksforGeeks"/></a>
+<a href="https://x.com/ravixpanchal"><img src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=ffffff&labelColor=161b22" alt="X"/></a>
 
 <br/>
 
